@@ -133,7 +133,7 @@ main,footer{position:relative;z-index:1}
 .flag.on~.flow .t{border-color:var(--accent);color:var(--accent)}
 
 /* ---------- PROJECTS (stacking cards) ---------- */
-.projects{padding:140px 40px 60px;max-width:1400px;margin:0 auto}
+.projects{padding:100px 40px 60px;max-width:1400px;margin:0 auto}
 .phead{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;margin-bottom:60px}
 .phead h2{font-size:clamp(48px,9vw,150px);font-weight:800;letter-spacing:-.06em;line-height:.88}
 .phead h2 .it{font-weight:400;color:var(--accent);letter-spacing:-.02em}
@@ -238,6 +238,96 @@ main,footer{position:relative;z-index:1}
 .socials a{padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);font-size:14.5px;font-weight:500}
 .socials a:hover{background:var(--ink);color:var(--bg)}
 footer{display:flex;justify-content:space-between;padding:24px 40px;font-size:13px;color:var(--ink3);flex-wrap:wrap;gap:10px}
+
+/* ---------- FLAGSHIP: Revenue OS ---------- */
+.fs-left{position:relative}
+.tcart{display:inline-flex;align-items:center;gap:12px;padding:10px 16px 10px 10px;border-radius:18px;background:var(--panel);border:1px solid var(--line);box-shadow:0 18px 40px -22px rgba(14,14,18,.45);transition:border-color .4s}
+.tcart .ti{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:#fff4e0;transition:background .4s}
+.tcart .tt{display:flex;flex-direction:column;line-height:1.25}
+.tcart b{font-size:14.5px;font-weight:600}
+.tcart small{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--ink3)}
+.tcart.sw .tt,.tcart.sw .ti{opacity:0;transform:translateY(6px)}
+.tcart .tt,.tcart .ti{transition:opacity .3s,transform .3s,background .4s}
+.tcart.s1 .ti{background:#e6e9ff}.tcart.s2 .ti{background:#e0f2fe}
+.tcart.ok{border-color:rgba(22,163,74,.45)}.tcart.ok .ti{background:#dcfce7}.tcart.ok b{color:var(--ok)}
+
+.proofline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;width:fit-content;margin-top:22px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--ink3);transition:color .3s,border-color .3s}
+.proofline .ok{color:var(--ok)}.proofline .go{color:var(--accent)}
+.proofline:hover{color:var(--ink2);border-color:var(--accent)}
+@media(max-width:900px){.proofline{border-radius:16px}}
+
+.fs{position:relative;padding:140px 40px 0;max-width:1400px;margin:0 auto}
+.fs-top{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.fs .kick{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono",monospace;font-size:13px;padding:6px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--line);color:var(--ink2)}
+.fs .kick b{color:#f59e0b}
+.fs h2{font-size:clamp(56px,9vw,150px);font-weight:800;letter-spacing:-.06em;line-height:.86;margin:22px 0 22px}
+.fs h2 .it{font-weight:400;letter-spacing:-.02em;background:linear-gradient(90deg,#ff7ab6,#7b8cff,#55d6be);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fs-lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--ink2);max-width:520px}
+.fs-lede b{color:var(--ink);font-weight:600}
+.fs-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.fs-acts a{padding:13px 20px;border-radius:999px;font-size:14.5px;font-weight:600;border:1px solid var(--line);background:var(--panel)}
+.fs-acts a.p{background:var(--ink);color:var(--bg);border-color:transparent}
+.fs-note{margin-top:16px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ink3)}
+.device{border-radius:22px;background:var(--surface);border:1px solid var(--line);box-shadow:0 50px 100px -40px rgba(79,91,247,.45),0 30px 60px -30px rgba(14,14,18,.35);overflow:hidden;transform:perspective(1600px) rotateY(-6deg) rotateX(3deg);transition:transform .8s cubic-bezier(.2,.9,.2,1)}
+.device:hover{transform:none}
+.chrome{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--ink3)}
+.chrome i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.chrome span{margin-left:10px;flex:1;padding:4px 10px;border-radius:8px;background:var(--bg2,rgba(14,14,18,.04))}
+.shots{position:relative;aspect-ratio:1440/1000;background:var(--bg)}
+.shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .6s}
+.shots img.on{opacity:1}
+.tabs{display:flex;gap:6px;padding:12px 16px;border-top:1px solid var(--line)}
+.tabs button{padding:7px 14px;border-radius:999px;font-size:13px;font-weight:500;color:var(--ink2);border:1px solid transparent;position:relative;overflow:hidden}
+.tabs button.on{color:var(--ink);border-color:var(--line);background:var(--glass)}
+.tabs button.on::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);animation:tabp 4.5s linear forwards}
+.tabs.stop button.on::after{display:none}
+@keyframes tabp{to{width:100%}}
+
+.cartflow{position:relative;height:260vh;margin-top:90px}
+.cf-sticky{position:sticky;top:14vh;display:flex;flex-direction:column;gap:36px}
+.cf-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.cf-h h3{font-size:clamp(32px,4.4vw,64px);font-weight:800;letter-spacing:-.05em;line-height:.95}
+.cf-h h3 .it{font-weight:400;color:var(--accent);letter-spacing:-.02em}
+.cf-h p{max-width:380px;color:var(--ink2);font-size:15.5px;line-height:1.55}
+.cf-line{position:relative;height:2px;background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 12px);margin:0 10%}
+.cf-fill{position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,#ff7ab6,#7b8cff,#55d6be)}
+.cf-cart{position:absolute;top:-22px;left:0;font-size:30px;transform:translateX(-50%);filter:drop-shadow(0 8px 12px rgba(79,91,247,.35));transition:transform .3s}
+.cf-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cf-step{border-radius:22px;padding:20px;background:var(--panel);border:1px solid var(--line);opacity:.35;transform:translateY(14px);transition:all .6s cubic-bezier(.2,.9,.2,1)}
+.cf-step.on{opacity:1;transform:none}
+.cf-step.now{border-color:var(--accent);box-shadow:0 24px 50px -28px rgba(79,91,247,.6)}
+.cf-step .t{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--accent)}
+.cf-step .e{font-size:28px;margin:10px 0 6px}
+.cf-step b{display:block;font-size:17px;letter-spacing:-.02em;margin-bottom:6px}
+.cf-step p{font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.gates{margin-top:12px;display:grid;gap:5px}
+.gate{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--ink3);display:flex;gap:6px;transition:color .4s}
+.gate::before{content:"○"}
+.cf-step.on .gate{color:var(--ok)}
+.cf-step.on .gate::before{content:"✓"}
+.holdout{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:18px;border:1px dashed var(--line);background:var(--glass);font-size:14.5px;color:var(--ink2);width:fit-content}
+.holdout span{font-size:22px;filter:grayscale(1);opacity:.7}
+.holdout b{color:var(--ink)}
+
+.proof{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);margin-top:20px}
+.proof div{padding:34px 24px;border-right:1px solid var(--line)}
+.proof div:last-child{border-right:0}
+.proof b{display:block;font-size:clamp(34px,4vw,58px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.proof span{display:block;margin-top:10px;font-size:14px;color:var(--ink2);line-height:1.45}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.how div{border-radius:26px;padding:28px;background:var(--panel);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.9,.2,1)}
+.how div:hover{transform:translateY(-6px) rotate(-.6deg)}
+.how .ic{font-size:28px}
+.how h4{font-size:21px;letter-spacing:-.03em;margin:14px 0 8px}
+.how p{font-size:14.5px;line-height:1.55;color:var(--ink2)}
+
+@media(max-width:900px){
+  .fs{padding:90px 18px 20px}.fs-top{grid-template-columns:1fr;gap:36px}.device{transform:none}
+  .cartflow{height:auto;margin-top:50px}.cf-sticky{position:static;height:auto;gap:24px}
+  .cf-line{display:none}.cf-steps{grid-template-columns:1fr}.cf-step{opacity:1;transform:none}
+  .proof{grid-template-columns:1fr 1fr}.proof div:nth-child(2){border-right:0}.proof div{border-bottom:1px solid var(--line)}
+  .how{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -257,7 +347,7 @@ footer{display:flex;justify-content:space-between;padding:24px 40px;font-size:13
     <span class="row r2"><span>you <span class="it">don't see.</span></span></span>
   </h1>
   <div class="bottom">
-    <p>Backend engineer, 10 years in. By day I build <b>SaaS platforms</b> that handle real money and real customers. By night I build <b>AI agents</b> that make phone calls, run stores and explain their decisions.</p>
+    <p>Backend engineer, 10 years in. By day I build <b>SaaS platforms</b> that handle real money and real customers. By night I build things like <b>Revenue OS</b>, a multi-tenant platform that wins back lost sales, and <b>AI agents</b> that make phone calls and explain their decisions.</p>
     <div class="term" id="term"></div>
   </div>
 </header>
@@ -302,14 +392,63 @@ footer{display:flex;justify-content:space-between;padding:24px 40px;font-size:13
       </div>
     </article>
     <article class="panel">
-      <div><div class="log">→ queue · <b>7 jobs</b> waiting</div>
+      <div><div class="log">→ queue · <b>8 jobs</b> waiting</div>
         <h3>And after<br><span class="it">hours…</span></h3>
-        <p>On my own time I build AI products end to end, from the model to the deploy. Six of them are live. Keep scrolling. ↓</p></div>
+        <p>On my own time I build AI products end to end, from the model to the deploy. Seven of them are live. Keep scrolling. ↓</p></div>
       <div class="viz" style="font-family:'JetBrains Mono',monospace;font-size:13px;gap:8px">
-        <div>📞 voice-agent ........ <span style="color:var(--ok)">live</span></div><div>🛒 commerce-ops ....... <span style="color:var(--ok)">live</span></div><div>⚡ aether ............. <span style="color:var(--ok)">live</span></div><div>💛 careloop ........... <span style="color:var(--ok)">live</span></div><div>🧵 support-copilot .... <span style="color:var(--ok)">live</span></div><div>🩺 health-capital ..... <span style="color:var(--ok)">live</span></div><div>🛍️ grocery-arch ....... <span style="color:var(--ink3)">code</span></div>
+        <div>💸 revenue-os ......... <span style="color:var(--ok)">live</span> ★</div><div>📞 voice-agent ........ <span style="color:var(--ok)">live</span></div><div>🛒 commerce-ops ....... <span style="color:var(--ok)">live</span></div><div>⚡ aether ............. <span style="color:var(--ok)">live</span></div><div>💛 careloop ........... <span style="color:var(--ok)">live</span></div><div>🧵 support-copilot .... <span style="color:var(--ok)">live</span></div><div>🩺 health-capital ..... <span style="color:var(--ok)">live</span></div><div>🛍️ grocery-arch ....... <span style="color:var(--ink3)">code</span></div>
       </div>
     </article>
   </div>
+</section>
+
+<!-- FLAGSHIP: REVENUE OS -->
+<section class="fs" id="revenue-os">
+  <div class="fs-top">
+    <div class="fs-left">
+      <div class="tcart" id="tcart" aria-live="polite"><span class="ti" id="tci">🛒</span><span class="tt"><b id="tct">Cart abandoned</b><small id="tcs">Brickell Bike Supply · $84.20</small></span></div>
+      <h2>Revenue<br><span class="it">OS.</span></h2>
+      <p class="fs-lede">A <b>multi-tenant platform</b> that wins back abandoned carts for online stores. It sends an SMS first, then an <b>AI voice call</b>, then a human closer, and it never breaks consent or quiet hours. Every rupee moves through a <b>double-entry ledger</b>.</p>
+      <div class="fs-acts">
+        <a class="p mag" href="https://revenue-os-zeta.vercel.app" target="_blank" rel="noopener" data-cursor="Open">Live demo ↗</a>
+        <a class="mag" href="https://revenue-os-zeta.vercel.app/architecture" target="_blank" rel="noopener" data-cursor="Tour">Architecture tour</a>
+        <a class="mag" href="https://github.com/Shelunagori/revenue-os" target="_blank" rel="noopener" data-cursor="Code">GitHub</a>
+      </div>
+      <div class="fs-note">portfolio POC · synthetic data · built to scale to 1,000+ merchants</div>
+    </div>
+    <div class="device">
+      <div class="chrome"><i></i><i></i><i></i><span>revenue-os-zeta.vercel.app</span></div>
+      <div class="shots" id="shots">
+        <img data-s="overview" alt="Revenue OS overview dashboard">
+        <img data-s="recovery" alt="Revenue OS recovery journeys">
+        <img data-s="wallet" alt="Revenue OS prepaid wallet ledger">
+      </div>
+      <div class="tabs" id="tabs"><button data-s="overview" class="on">Overview</button><button data-s="recovery">Recovery</button><button data-s="wallet">Wallet</button></div>
+    </div>
+  </div>
+
+  <div class="cartflow" id="cartflow">
+    <div class="cf-sticky">
+      <div class="cf-h"><h3>Follow one<br><span class="it">abandoned cart.</span></h3><p>Scroll. Before every message, the platform checks again whether it's still allowed to send one.</p></div>
+      <div class="cf-line"><div class="cf-fill" id="cfFill"></div><div class="cf-cart" id="cfCart">🛒</div></div>
+      <div class="cf-steps">
+        <div class="cf-step"><span class="t">t + 0</span><div class="e">🛍️</div><b>Cart abandoned</b><p>The store sends a signed webhook. It's stored and acknowledged in milliseconds.</p><div class="gates"><span class="gate">signature</span><span class="gate">idempotent</span></div></div>
+        <div class="cf-step"><span class="t">+ 30 min</span><div class="e">💬</div><b>SMS nudge</b><p>A friendly reminder, but only if the shopper agreed to hear from the store.</p><div class="gates"><span class="gate">consent</span><span class="gate">quiet hours</span><span class="gate">wallet &gt; 0</span></div></div>
+        <div class="cf-step"><span class="t">+ 2 h</span><div class="e">📞</div><b>AI voice call</b><p>Still no order? An AI agent calls, in the shopper's local daytime.</p><div class="gates"><span class="gate">consent</span><span class="gate">09:00–21:00 local</span><span class="gate">wallet &gt; 0</span></div></div>
+        <div class="cf-step"><span class="t">+ 24 h</span><div class="e">🎟️</div><b>Code + human</b><p>A discount code goes out, and the hard cases go to a human closer.</p><div class="gates"><span class="gate">STOP respected</span><span class="gate">re-checked at send</span></div></div>
+        <div class="cf-step"><span class="t">+ 72 h</span><div class="e">📈</div><b>Measured</b><p>An order only counts if there's evidence that we caused it. Then it's posted to the ledger.</p><div class="gates"><span class="gate">evidence first</span><span class="gate">ledger balanced</span></div></div>
+      </div>
+      <div class="holdout"><span>🛒</span><div><b>10% holdout.</b> Some carts are never contacted, but always tracked. That's how the lift is proven, not guessed.</div></div>
+    </div>
+  </div>
+
+
+  <div class="how">
+    <div><span class="ic">🧱</span><h4>Walls in the database</h4><p>The API runs as a role that can't bypass Row-Level Security, so cross-tenant reads and writes fail in Postgres itself, not just in code.</p></div>
+    <div><span class="ic">📒</span><h4>A ledger Postgres guards</h4><p>Unbalanced, edited or deleted entries are rejected by database triggers. Money is stored in integer minor units, and refunds reverse proportionally.</p></div>
+    <div><span class="ic">🚦</span><h4>Compliance is a gate</h4><p>Consent, STOP and quiet hours in the shopper's time zone are checked again at send time, not just when the message is scheduled.</p></div>
+  </div>
+  <a class="proofline" href="https://github.com/Shelunagori/revenue-os#how-we-know-its-correct" target="_blank" rel="noopener" data-cursor="Proof"><span class="ok">✓</span> 534 tests on real Postgres · 97.5% coverage · WCAG AA checked · 0 wallet drift under load <span class="go">see the proof ↗</span></a>
 </section>
 
 <!-- PROJECTS -->
@@ -328,7 +467,7 @@ footer{display:flex;justify-content:space-between;padding:24px 40px;font-size:13
   <div class="stop"><span class="y">2021 — 24</span><span class="c">MJB Technologies</span><span class="r">Team Lead · broke up a monolith</span></div>
   <div class="stop"><span class="y">2021</span><span class="c">Gleantap</span><span class="r">Backend · multi-tenant SaaS</span></div>
   <div class="stop"><span class="y">2019 — 21</span><span class="c">Tailwebs</span><span class="r">Real-time apps & chatbots</span></div>
-  <div class="stop"><span class="y">2017 — 19</span><span class="c">Poets IT · Udaipur</span><span class="r">Where it started</span></div>
+  <div class="stop"><span class="y">2017 — 19</span><span class="c">PHP Poets</span><span class="r">Where it started</span></div>
 </section>
 
 <!-- CONTACT -->
@@ -405,7 +544,7 @@ document.getElementById("cards").innerHTML=P.map((p,i)=>`<div class="pcard" styl
   <div class="stage">${p.stage}</div></div></div>`).join("");
 
 /* terminal in hero */
-(async()=>{const t=document.getElementById("term");const L=[["$ ","curl api.shailendra.dev/me"],["","<span class='d'>→ resolving…</span>"],["","<span class='g'>HTTP/1.1 200 OK</span> <span class='d'>· 487ms</span>"],["","{ <span class='v'>\"role\"</span>: \"backend engineer\","],["","  <span class='v'>\"years\"</span>: 10, <span class='v'>\"status\"</span>: \"open\" }"]];
+(async()=>{const t=document.getElementById("term");const L=[["$ ","curl shelunagori.github.io/me"],["","<span class='d'>→ resolving…</span>"],["","<span class='g'>HTTP/1.1 200 OK</span> <span class='d'>· 487ms</span>"],["","{ <span class='v'>\"role\"</span>: \"backend engineer\","],["","  <span class='v'>\"years\"</span>: 10, <span class='v'>\"status\"</span>: \"open\" }"]];
   const w=ms=>new Promise(r=>setTimeout(r,ms));let html="";
   for(const [pre,txt] of L){if(pre){for(let i=0;i<=txt.length;i++){t.innerHTML=html+pre+txt.slice(0,i)+"▍";await w(38)}html+=pre+txt+"<br>"}else{await w(420);html+=txt+"<br>";t.innerHTML=html+"▍"}}
   t.innerHTML=html+"<span class='d'>↓ scroll</span>"})();
@@ -431,6 +570,40 @@ document.addEventListener("pointerover",e=>{const a=e.target.closest("a,button")
 document.addEventListener("pointerout",e=>{if(e.target.closest("a,button")){ring.classList.remove("big");cur.classList.remove("hide");ring.textContent=""}if(e.target.closest(".portal,.flag"))ring.classList.remove("soft")});
 document.addEventListener("pointermove",e=>{document.querySelectorAll(".mag").forEach(m=>{const r=m.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy);
   m.style.transform=d<r.width?`translate(${dx*.3}px,${dy*.3}px)`:""})});
+
+
+/* ===== Revenue OS: theme-aware screenshots + tabs + cart scroll story ===== */
+(function(){
+  const imgs=[...document.querySelectorAll("#shots img")],tabs=document.getElementById("tabs"),btns=[...tabs.querySelectorAll("button")];
+  const theme=()=>document.documentElement.dataset.theme==="dark"?"dark":"light";
+  const load=()=>imgs.forEach(i=>i.src=`assets/revenue-os/${i.dataset.s}-${theme()}.jpg`);
+  let cur="overview",auto=true;
+  const show=s=>{cur=s;imgs.forEach(i=>i.classList.toggle("on",i.dataset.s===s));btns.forEach(b=>{b.classList.remove("on");void b.offsetWidth;b.classList.toggle("on",b.dataset.s===s)})};
+  load();show(cur);
+  new MutationObserver(load).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+  tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;auto=false;tabs.classList.add("stop");show(b.dataset.s)});
+  setInterval(()=>{if(!auto)return;const n=btns[(btns.findIndex(b=>b.dataset.s===cur)+1)%btns.length];show(n.dataset.s)},4500);
+
+  const cf=document.getElementById("cartflow"),steps=[...cf.querySelectorAll(".cf-step")],cart=document.getElementById("cfCart"),fill=document.getElementById("cfFill");
+  function upd(){
+    if(innerWidth<=900){steps.forEach(s=>s.classList.add("on"));return}
+    const st=cf.querySelector(".cf-sticky"),off=innerHeight*.14,r=cf.getBoundingClientRect(),total=r.height-st.offsetHeight,p=Math.min(1,Math.max(0,(off-r.top)/total));
+    const k=Math.min(steps.length-1,Math.floor(p*steps.length));
+    steps.forEach((s,i)=>{s.classList.toggle("on",i<=k&&p>0.02||i===0);s.classList.toggle("now",i===k)});
+    cart.style.left=p*100+"%";fill.style.width=p*100+"%";cart.style.transform=`translateX(-50%) rotate(${Math.sin(p*40)*6}deg)`;
+  }
+  addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd();
+})();
+
+
+/* ===== Revenue OS: cart notification loop (illustrative animation, not live data) ===== */
+(function(){
+  const box=document.getElementById("tcart"),ic=document.getElementById("tci"),t=document.getElementById("tct"),s=document.getElementById("tcs");
+  const S=[["🛒","Cart abandoned","Brickell Bike Supply · $84.20",""],["💬","SMS sent","+30 min · consent ✓ · quiet hours ✓","s1"],["📞","AI call answered","+2 h · 09:00–21:00 local ✓","s2"],["✅","Recovered · $84.20","order credited to the ledger","ok"]];
+  let i=0;
+  setInterval(()=>{i=(i+1)%S.length;box.classList.add("sw");
+    setTimeout(()=>{const [a,b,c,k]=S[i];ic.textContent=a;t.textContent=b;s.textContent=c;box.className="tcart "+k;},300)},2200);
+})();
 
 /* ===== GSAP choreography ===== */
 if(window.gsap&&window.ScrollTrigger){
@@ -459,7 +632,7 @@ if(window.gsap&&window.ScrollTrigger){
   mm.add("(min-width: 901px)",()=>{cards.forEach((c,i)=>{if(i===cards.length-1)return;
     gsap.to(c.querySelector(".pin"),{scale:.9+i*.01,opacity:.85,ease:"none",scrollTrigger:{trigger:cards[i+1],start:"top bottom",end:"top "+(90+(i+1)*18)+"px",scrub:true}})})});
 
-  gsap.utils.toArray(".phead h2,.path h2,.contact h2").forEach(h=>gsap.from(h,{y:80,opacity:0,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:h,start:"top 85%"}}));
+  gsap.utils.toArray(".phead h2,.path h2,.contact h2,.fs h2,.cf-h h3").forEach(h=>gsap.from(h,{y:80,opacity:0,duration:1.2,ease:"expo.out",scrollTrigger:{trigger:h,start:"top 85%"}}));
   gsap.utils.toArray(".stop").forEach((s,i)=>gsap.from(s,{x:i%2?80:-80,opacity:0,duration:1,ease:"expo.out",scrollTrigger:{trigger:s,start:"top 90%"}}));
   gsap.from(".hi",{scale:0,rotate:-90,duration:1.2,ease:"back.out(1.6)",scrollTrigger:{trigger:".hi",start:"top 90%"}});
 }
